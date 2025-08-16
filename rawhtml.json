@@ -1,1 +1,99 @@
-{"warnings":{"main":{"*":"Unrecognized parameter: pageid."}},"batchcomplete":"","continue":{"sroffset":10,"continue":"-||"},"query":{"searchinfo":{"totalhits":189},"search":[{"ns":0,"title":"Claude Monet","pageid":29758,"size":29678,"wordcount":1438,"snippet":"Paintings by <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>. Paintings \u00c9douard Manet, <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span> painting in his studio boat, 1874, Neue Pinakothek \u00c9douard Manet, 1874, The <span class=\"searchmatch\">Monet</span> Family in","timestamp":"2025-03-20T22:25:00Z"},{"ns":0,"title":"Claude Monet. Exposition r\u00e9trospective.","pageid":141460075,"size":500,"wordcount":56,"snippet":"&lt;nowiki&gt;<span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>. Exposition r\u00e9trospective; <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>. Exposition r\u00e9trospective; <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>. Exposition r\u00e9trospective; art exhibition and catalog","timestamp":"2024-07-10T11:16:55Z"},{"ns":0,"title":"Rosa 'Claude Monet'","pageid":10581662,"size":405,"wordcount":14,"snippet":"Rosa &#039;<span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>&#039;, Jackson &amp; Perkins 1992 (United States) Synonyms Rosa &#039;Jacdesa&#039; Group Hybrid Tea","timestamp":"2024-09-16T13:15:57Z"},{"ns":0,"title":"Claude Monet catalogue raisonn\u00e9, 1991 Wildenstein","pageid":85990814,"size":28076,"wordcount":706,"snippet":"<span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>: Biographie et catalogue raisonn\u00e9, Volume V: Suppl\u00e9ment aux Peintures, Dessins, Pastels, Index / Daniel Wildenstein, 1991 123 655 1984 1985-","timestamp":"2024-04-09T00:28:13Z"},{"ns":0,"title":"Mus\u00e9e des Beaux-Arts de Rouen","pageid":78746,"size":1813,"wordcount":89,"snippet":"Clouet Dans un caf\u00e9, Gustave Caillebotte Gysbrechts Portrait dit de la Belle Z\u00e9lie, Ingres <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span> <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span> <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span> <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span> <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>","timestamp":"2024-09-29T14:02:58Z"},{"ns":0,"title":"Claude Monet catalogue raisonn\u00e9, 1996 Wildenstein","pageid":79272813,"size":94107,"wordcount":2123,"snippet":"<span class=\"searchmatch\">Monet</span>\u00a0: Catalogue raisonn\u00e9 - Werkverzeichnis / Daniel Wildenstein, 1996 1 2-4- 5 5a 6 7 8- 9 10 10a (= 47) 11 12 13 14 15 16 17 18 19 20 21- 22 22a 22b","timestamp":"2025-06-12T02:43:53Z"},{"ns":0,"title":"Cliffs in Normandy","pageid":9572733,"size":5088,"wordcount":204,"snippet":"Normandie <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>: Falaises pr\u00e8s de Pourville, 1882 <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>: Gros Temps \u00e0 Pourville <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>: Falaises \u00e0 Pourville, 1892 <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>: Cabane","timestamp":"2024-09-29T14:03:24Z"},{"ns":0,"title":"Monet & Architecture","pageid":68141963,"size":2001,"wordcount":11,"snippet":"<span class=\"searchmatch\">Monet</span> &amp; Architecture is an exhibition at the National Portrait Gallery, London.","timestamp":"2023-02-04T13:32:25Z"},{"ns":0,"title":"Claude Monet catalogue raisonn\u00e9, 1972 Bortolatto","pageid":79720604,"size":17154,"wordcount":389,"snippet":"L&#039;opera completa di <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>, 1870-1889 / Luigina Rossi Bortolatto, 1972 1 2 3 4 5 6 7 8 9 9A 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27","timestamp":"2025-02-23T13:15:31Z"},{"ns":0,"title":"Monet - Les Cath\u00e9drales de Rouen","pageid":49283281,"size":4834,"wordcount":380,"snippet":"et 1894 par <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>. La num\u00e9rotation provient du catalogue Wildenstein. Fran\u00e7ais\u00a0: Avant d&#039;entamer la s\u00e9rie des cath\u00e9drales, <span class=\"searchmatch\">Monet</span> avait repr\u00e9sent\u00e9","timestamp":"2025-04-24T16:22:41Z"}]}}
+{
+  "batchcomplete": "",
+  "continue": { "sroffset": 10, "continue": "-||" },
+  "query": {
+    "searchinfo": { "totalhits": 189 },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Claude Monet",
+        "pageid": 29758,
+        "size": 29678,
+        "wordcount": 1438,
+        "snippet": "Paintings by <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>. Paintings \u00c9douard Manet, <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span> painting in his studio boat, 1874, Neue Pinakothek \u00c9douard Manet, 1874, The <span class=\"searchmatch\">Monet</span> Family in",
+        "timestamp": "2025-03-20T22:25:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Claude Monet. Exposition r\u00e9trospective.",
+        "pageid": 141460075,
+        "size": 500,
+        "wordcount": 56,
+        "snippet": "&lt;nowiki&gt;<span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>. Exposition r\u00e9trospective; <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>. Exposition r\u00e9trospective; <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>. Exposition r\u00e9trospective; art exhibition and catalog",
+        "timestamp": "2024-07-10T11:16:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rosa 'Claude Monet'",
+        "pageid": 10581662,
+        "size": 405,
+        "wordcount": 14,
+        "snippet": "Rosa &#039;<span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>&#039;, Jackson &amp; Perkins 1992 (United States) Synonyms Rosa &#039;Jacdesa&#039; Group Hybrid Tea",
+        "timestamp": "2024-09-16T13:15:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Claude Monet catalogue raisonn\u00e9, 1991 Wildenstein",
+        "pageid": 85990814,
+        "size": 28076,
+        "wordcount": 706,
+        "snippet": "<span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>: Biographie et catalogue raisonn\u00e9, Volume V: Suppl\u00e9ment aux Peintures, Dessins, Pastels, Index / Daniel Wildenstein, 1991 123 655 1984 1985-",
+        "timestamp": "2024-04-09T00:28:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mus\u00e9e des Beaux-Arts de Rouen",
+        "pageid": 78746,
+        "size": 1813,
+        "wordcount": 89,
+        "snippet": "Clouet Dans un caf\u00e9, Gustave Caillebotte Gysbrechts Portrait dit de la Belle Z\u00e9lie, Ingres <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span> <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span> <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span> <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span> <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>",
+        "timestamp": "2024-09-29T14:02:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Claude Monet catalogue raisonn\u00e9, 1996 Wildenstein",
+        "pageid": 79272813,
+        "size": 94107,
+        "wordcount": 2123,
+        "snippet": "<span class=\"searchmatch\">Monet</span>\u00a0: Catalogue raisonn\u00e9 - Werkverzeichnis / Daniel Wildenstein, 1996 1 2-4- 5 5a 6 7 8- 9 10 10a (= 47) 11 12 13 14 15 16 17 18 19 20 21- 22 22a 22b",
+        "timestamp": "2025-06-12T02:43:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cliffs in Normandy",
+        "pageid": 9572733,
+        "size": 5088,
+        "wordcount": 204,
+        "snippet": "Normandie <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>: Falaises pr\u00e8s de Pourville, 1882 <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>: Gros Temps \u00e0 Pourville <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>: Falaises \u00e0 Pourville, 1892 <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>: Cabane",
+        "timestamp": "2024-09-29T14:03:24Z"
+      },
+      {
+        "ns": 0,
+        "title": "Monet & Architecture",
+        "pageid": 68141963,
+        "size": 2001,
+        "wordcount": 11,
+        "snippet": "<span class=\"searchmatch\">Monet</span> &amp; Architecture is an exhibition at the National Portrait Gallery, London.",
+        "timestamp": "2023-02-04T13:32:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Claude Monet catalogue raisonn\u00e9, 1972 Bortolatto",
+        "pageid": 79720604,
+        "size": 17154,
+        "wordcount": 389,
+        "snippet": "L&#039;opera completa di <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>, 1870-1889 / Luigina Rossi Bortolatto, 1972 1 2 3 4 5 6 7 8 9 9A 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27",
+        "timestamp": "2025-02-23T13:15:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Monet - Les Cath\u00e9drales de Rouen",
+        "pageid": 49283281,
+        "size": 4834,
+        "wordcount": 380,
+        "snippet": "et 1894 par <span class=\"searchmatch\">Claude</span> <span class=\"searchmatch\">Monet</span>. La num\u00e9rotation provient du catalogue Wildenstein. Fran\u00e7ais\u00a0: Avant d&#039;entamer la s\u00e9rie des cath\u00e9drales, <span class=\"searchmatch\">Monet</span> avait repr\u00e9sent\u00e9",
+        "timestamp": "2025-04-24T16:22:41Z"
+      }
+    ]
+  }
+}
